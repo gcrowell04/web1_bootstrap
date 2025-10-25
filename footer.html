@@ -1,0 +1,67 @@
+<footer class="site-footer mt-5 pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <a class="d-inline-flex align-items-center gap-2 mb-3 text-decoration-none" href="index.html" aria-label="Home">
+          <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24" rx="6" fill="var(--brand-1)"/>
+            <path d="M7 12h10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span class="fw-bold" style="color:#fff">Gage</span>
+        </a>
+
+        <p class="text-muted" style="color:rgba(255,255,255,.7); max-width:360px;">
+          Short product blurb that orients visitors and reinforces the brand promise.
+        </p>
+
+        <div class="d-flex gap-2 mt-3">
+          <a class="social-btn" href="#" aria-label="Twitter">T</a>
+          <a class="social-btn" href="#" aria-label="GitHub">GH</a>
+          <a class="social-btn" href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <h6 class="text-uppercase mb-3" style="color:rgba(255,255,255,.9)">Product</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="pricing.html">Roadmap</a></li>
+          <li><a href="index.html#integrations">Integrations</a></li>
+          <li><a href="index.html#api">API</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <h6 class="text-uppercase mb-3" style="color:rgba(255,255,255,.9)">Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="about.html">About</a></li>
+          <li><a href="about.html#careers">Careers</a></li>
+          <li><a href="about.html#press">Press</a></li>
+          <li><a href="index.html#legal">Legal</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <h6 class="text-uppercase mb-3" style="color:rgba(255,255,255,.9)">Stay updated</h6>
+        <form id="subscribeForm" class="d-flex gap-2" onsubmit="event.preventDefault();subscribeHandler();">
+          <div class="input-group input-group-sm" style="max-width:360px">
+            <input id="emailInput" class="form-control" type="email" placeholder="Your email" aria-label="Email" required>
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </div>
+        </form>
+        <p class="small mt-3" style="color:rgba(255,255,255,.65);">Get product updates and occasional tips. Unsubscribe anytime.</p>
+      </div>
+    </div>
+
+    <hr class="mt-4" style="border-color:rgba(255,255,255,.06)">
+
+    <div class="d-md-flex justify-content-between align-items-center pt-3">
+      <small style="color:rgba(255,255,255,.65)">© <span id="footerYear"></span> Gage. All rights reserved.</small>
+      <div class="d-flex gap-3">
+        <a href="index.html#privacy" class="small" style="color:rgba(255,255,255,.7)">Privacy</a>
+        <a href="index.html#terms" class="small" style="color:rgba(255,255,255,.7)">Terms</a>
+        <a href="index.html#sitemap" class="small" style="color:rgba(255,255,255,.7)">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>

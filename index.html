@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gage — Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="styles.min.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- header -->
+  <!-- include header.html server-side or paste its content here -->
+  <div id="header-placeholder"></div>
+
+  <main class="py-5">
+    <div class="container tabs-container">
+      <h1 class="display-5 fw-bold">Welcome to Gage</h1>
+      <p class="lead text-secondary">A concise value proposition that tells users what you do and why it matters.</p>
+      <!-- more home content -->
+    </div>
+  </main>
+
+  <!-- footer -->
+  <div id="footer-placeholder"></div>
+
+  <button class="btn btn-primary back-to-top" id="backToTop" aria-label="Back to top" style="display:none">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // client-side partial injection (optional for static setups)
+    (async function(){
+      const load = async (selector, file) => {
+        try { const r = await fetch(file); if (r.ok) document.querySelector(selector).innerHTML = await r.text(); }
+        catch(e){ console.warn('partial load failed', file); }
+      };
+      await load('#header-placeholder','header.html');
+      await load('#footer-placeholder','footer.html');
+    })();
+  </script>
+</body>
+</html>
